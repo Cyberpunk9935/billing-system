@@ -1,0 +1,9 @@
+Invoice ID: 1
+Customer: sawan
+Date: 2026-03-22T20:30:25.247308300
+Items:
+mobile x500 = 1000000.0
+Subtotal: 1000000.0
+Tax: 100000.0
+Total: 1100000.0
+Status: Paid
